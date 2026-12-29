@@ -2,12 +2,13 @@
 
 Une commune peut relever de plusieurs codes postaux. Avant de proposer une zone ou de la transférer, vérifiez quelles populations vous pouvez attribuer à un seul secteur et lesquelles restent à préciser.
 
-## Méthode de calcul
+## Télécharger un classeur Excel (.xlsx)
 
-1. Pour chaque code postal du secteur, relevez les communes desservies. Vérifiez aussi les autres codes de chacune de ces communes.
-2. Additionnez par code postal la population des communes qui ont ce seul code. Traitez les autres communes séparément, une fois chacune, en les repérant par leur code Insee.
-3. Si tous les codes d’une commune sont entièrement attribués au même secteur, affectez-lui sa population. En cas de partage, de code manquant ou de désaccord sur une limite, gardez cette population en attente. Un code postal inconnu exige une vérification à la source.
-4. Recommencez pour la nouvelle répartition et comparez les mêmes communes avant et après le transfert. Conservez les populations en attente dans le total de contrôle.
+Chaque classeur contient les données nécessaires et un exemple à Metz. Un seul fichier suffit. Ouvrez-le dans un tableur, enregistrez une copie et travaillez localement. Les calculs et les décisions d’affectation sont manuels.
+
+- [Consulter les correspondances entre communes et codes postaux](https://github.com/asmisha/secteurs-postaux-fr/releases/download/v1.0.0/codes-postaux-metropole-2027.xlsx) · Retrouvez les communes d’un code et les autres codes associés à chacune.
+- [Préparer une proposition pour un candidat](https://github.com/asmisha/secteurs-postaux-fr/releases/download/v1.0.0/zone-candidat-2027.xlsx) · Comparez la zone envisagée aux secteurs existants et relevez les points à clarifier avant transmission.
+- [Réaffecter un secteur entre commerciaux](https://github.com/asmisha/secteurs-postaux-fr/releases/download/v1.0.0/repartition-commerciaux-2027.xlsx) · Si vos priorités changent ou si un commercial reprend un portefeuille, comparez les affectations avant et après le transfert, à périmètre constant.
 
 ## Exemple : à qui attribuer Metz ?
 
@@ -18,7 +19,7 @@ Dans cet exemple fictif, le secteur A couvre les codes 57000, 57050 et 57070. Le
 | 57000 · aucune commune à code unique | 0 | A | A |
 | 57050 · quatre communes à code unique | 12 672 | A | A |
 | 57070 · cinq communes à code unique | 5 575 | A | B |
-| M57463 · Metz (code Insee 57463) | 122 495 | A | Attente |
+| M57463 · Metz | 122 495 | A | Attente |
 
 Le total reste de 140 742 habitants. Le projet en attribue 12 672 à A et 5 575 à B. Avant de répartir les 122 495 restants, vérifiez les limites retenues par le réseau. Les codes postaux seuls ne permettent pas de répartir la population communale entre les deux secteurs.
 
@@ -33,4 +34,4 @@ Données consultées le 29 décembre 2026 et réutilisées sous [Licence Ouverte
 
 ## Signaler une erreur
 
-[Ouvrir un signalement public](https://github.com/asmisha/secteurs-postaux-fr/issues) en précisant le point à vérifier et en utilisant un exemple fictif. Gardez vos documents de travail, coordonnées, listes de clients et informations contractuelles confidentiels.
+[Ouvrir un signalement public](https://github.com/asmisha/secteurs-postaux-fr/issues) en précisant le fichier, l’onglet et une situation fictive. Gardez vos documents de travail, coordonnées, listes de clients et informations contractuelles confidentiels.
